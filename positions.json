@@ -1,0 +1,11 @@
+{
+  "positions": [
+    {
+      "price": 3992.09,
+      "sizeUSD": 50,
+      "qty": 0.012
+    }
+  ],
+  "avgEntryPrice": 3992.09,
+  "totalOpenUSD": 50
+}
